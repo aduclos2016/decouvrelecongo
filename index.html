@@ -2,6 +2,8 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Amandine Découvre le Congo | Art, culture et savoir-faire à Pointe-Noire</title>
     <meta name="description" content="Une série documentaire à Pointe-Noire, en République du Congo : sculpteurs, vanniers, sapeurs, cuisine de rue. Découvre le teaser et les épisodes." />
@@ -45,11 +47,6 @@
       "email": "contact@decouvrelecongo.com",
       "founder": {
         "@id": "https://decouvrelecongo.com/#amandine"
-      },
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Duclos Agency",
-        "url": "https://duclosagency.lu"
       },
       "sameAs": [
         "https://www.youtube.com/@decouvrelecongo",
@@ -96,14 +93,12 @@
 
     <link rel="icon" type="image/png" sizes="48x48" href="images/web/favicon-48.png" />
     <link rel="apple-touch-icon" href="images/web/apple-touch-icon.png" />
-    <link rel="preload" as="image" type="image/webp" href="images/web/fond-banniere.webp" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bevan&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <link rel="stylesheet" href="polices/polices.css" />
+    <link rel="stylesheet" href="leaflet/leaflet.css" />
+    <script src="leaflet/leaflet.js" defer></script>
     <link rel="stylesheet" href="style.css" />
     <script src="episodes.js" defer></script>
+    <script src="site.js" defer></script>
   </head>
   <body>
     <a class="vers-contenu" href="#contenu">Aller au contenu</a>
@@ -124,17 +119,20 @@
     <main id="contenu">
       <section class="accueil" id="accueil">
         <div class="accueil-texte">
-          <h1><img src="images/web/logo-amandine-decouvre-le-congo.webp" width="1500" height="519" alt="Amandine découvre le Congo" /></h1>
-          <p>Une série documentaire tournée à Pointe-Noire, en République du Congo. Ici, la culture ne se visite pas. Elle se vit.</p>
+          <h1><img class="accueil-portrait" src="images/web/logo-portrait.webp" width="499" height="519" alt="" /><img class="accueil-titre" src="images/web/logo-titre.webp" width="1097" height="331" alt="Amandine découvre le Congo" /></h1>
+          <p>Une série documentaire tournée à Pointe-Noire, en République du Congo. Ici, la culture ne se visite pas. Elle&nbsp;se&nbsp;vit.</p>
           <div class="actions">
             <a class="bouton" href="#episodes-teaser"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Regarder le teaser</a>
             <a class="bouton bouton--creux" href="#episodes">Voir les épisodes</a>
           </div>
         </div>
-        <div class="accueil-images" aria-hidden="true">
-          <img width="760" height="950" style="object-position:28% 45%" src="images/web/peinture.webp" alt="Victoire trempe son pinceau dans les couleurs" />
-          <img width="760" height="950" style="object-position:38% 60%" src="images/web/sculpture.webp" alt="Les mains du sculpteur râpent une tortue en bois" />
-          <img width="760" height="950" style="object-position:30% 45%" src="images/web/maboke.webp" alt="Des mains tiennent un maboké enveloppé dans des feuilles" />
+        <div class="mur" aria-hidden="true">
+          <div><img src="images/web/mur/statuettes.webp" width="440" height="550" alt="" /><img src="images/web/mur/cacahuetes.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-4.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes.webp" width="440" height="550" alt="" /><img src="images/web/mur/cacahuetes.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-4.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes.webp" width="440" height="550" alt="" /><img src="images/web/mur/cacahuetes.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-4.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes.webp" width="440" height="550" alt="" /><img src="images/web/mur/cacahuetes.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-4.webp" width="440" height="550" alt="" /></div>
+          <div><img src="images/web/mur/poisson-fume.webp" width="440" height="550" alt="" /><img src="images/web/mur/papa-marc.webp" width="440" height="550" alt="" /><img src="images/web/mur/disques.webp" width="440" height="550" alt="" /><img src="images/web/mur/poisson-fume.webp" width="440" height="550" alt="" /><img src="images/web/mur/papa-marc.webp" width="440" height="550" alt="" /><img src="images/web/mur/disques.webp" width="440" height="550" alt="" /><img src="images/web/mur/poisson-fume.webp" width="440" height="550" alt="" /><img src="images/web/mur/papa-marc.webp" width="440" height="550" alt="" /><img src="images/web/mur/disques.webp" width="440" height="550" alt="" /><img src="images/web/mur/poisson-fume.webp" width="440" height="550" alt="" /><img src="images/web/mur/papa-marc.webp" width="440" height="550" alt="" /><img src="images/web/mur/disques.webp" width="440" height="550" alt="" /></div>
+          <div><img src="images/web/mur/outils.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-1.webp" width="440" height="550" alt="" /><img src="images/web/mur/outils.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-1.webp" width="440" height="550" alt="" /><img src="images/web/mur/outils.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-1.webp" width="440" height="550" alt="" /><img src="images/web/mur/outils.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-1.webp" width="440" height="550" alt="" /></div>
+          <div><img src="images/web/mur/statue.webp" width="440" height="550" alt="" /><img src="images/web/mur/etagere.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/statue.webp" width="440" height="550" alt="" /><img src="images/web/mur/etagere.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/statue.webp" width="440" height="550" alt="" /><img src="images/web/mur/etagere.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/statue.webp" width="440" height="550" alt="" /><img src="images/web/mur/etagere.webp" width="440" height="550" alt="" /><img src="images/web/mur/masques-2.webp" width="440" height="550" alt="" /></div>
+          <div><img src="images/web/mur/kiebe-kiebe-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/sacre.webp" width="440" height="550" alt="" /><img src="images/web/mur/barman.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/sacre.webp" width="440" height="550" alt="" /><img src="images/web/mur/barman.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/sacre.webp" width="440" height="550" alt="" /><img src="images/web/mur/barman.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/sacre.webp" width="440" height="550" alt="" /><img src="images/web/mur/barman.webp" width="440" height="550" alt="" /></div>
+          <div><img src="images/web/mur/statuettes-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/atelier.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-3.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/atelier.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-3.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/atelier.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-3.webp" width="440" height="550" alt="" /><img src="images/web/mur/statuettes-2.webp" width="440" height="550" alt="" /><img src="images/web/mur/atelier.webp" width="440" height="550" alt="" /><img src="images/web/mur/kiebe-kiebe-3.webp" width="440" height="550" alt="" /></div>
         </div>
       </section>
 
@@ -168,25 +166,25 @@
 
       <section class="rencontres" id="rencontres">
         <h2>Les rencontres</h2>
-        <p class="rencontres-intro">Quelques personnes que j'ai filmées à Pointe-Noire.</p>
+        <p class="rencontres-intro">Quelques personnes que j'ai filmées à Pointe-Noire. Clique sur un portrait pour faire connaissance.</p>
         <ul>
-          <li><img src="images/web/rencontre-papa-alphonse.webp" width="1000" height="1250" alt="Illustration : papa Alphonse taille une pièce de bois dans son atelier" loading="lazy" /><h3>Papa Alphonse</h3><p>Sculpteur sur bois</p></li>
-          <li><img src="images/web/rencontre-victoire.webp" width="1000" height="1250" alt="Illustration : Victoire sourit devant une peinture murale colorée" loading="lazy" /><h3>Victoire</h3><p>Artiste visuelle</p></li>
-          <li><img src="images/web/rencontre-maman-danielle.webp" width="1000" height="1250" alt="Illustration : maman Danielle, en robe rouge" loading="lazy" /><h3>Maman Danielle</h3><p>Vendeuse de beignets</p></li>
+          <li class="personne" data-grand="images/web/rencontre-papa-alphonse.webp" data-titre="Papa Alphonse"><span class="cadre"><img src="images/web/rencontre-papa-alphonse.webp" width="1000" height="1250" alt="Illustration : papa Alphonse taille une pièce de bois dans son atelier" loading="lazy" /></span><h3>Papa Alphonse</h3><p>Sculpteur sur bois</p><button type="button" class="ouvrir" aria-label="Faire connaissance avec Papa Alphonse">Faire connaissance</button><div class="geste-texte" hidden><p>Il voit une tortue là où moi, je ne voyais qu'un bout de bois. C'est ce qui m'a marquée chez Papa Alphonse.</p><p>Rien ne le destinait à la sculpture : il avait appris l'électricité et le bâtiment. À vingt et un ans, il entre par curiosité dans les ateliers de sculpteurs de Pointe-Noire, et c'est le déclic. C'était il y a quarante ans.</p><p>Aujourd'hui, il sculpte au bord de la route, là où tout le monde peut le regarder travailler. Mais il me l'a dit : derrière lui, presque personne n'apprend ce métier.</p><p class="suite">Son épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="personne" data-grand="images/web/rencontre-victoire.webp" data-titre="Victoire"><span class="cadre"><img src="images/web/rencontre-victoire.webp" width="1000" height="1250" alt="Illustration : Victoire sourit devant une peinture murale colorée" loading="lazy" /></span><h3>Victoire</h3><p>Artiste visuelle</p><button type="button" class="ouvrir" aria-label="Faire connaissance avec Victoire">Faire connaissance</button><a class="insta" href="https://www.instagram.com/notescongo/" target="_blank" rel="noopener">Instagram : @notescongo</a><div class="geste-texte" hidden><p>Un magnet, une carte postale, un carnet : avec Victoire, un souvenir du Congo tient dans la main.</p><p>Elle dessine, elle peint, et elle a créé Notes Congo, sa boutique à Pointe-Noire. Ses magnets sont en argile, et elle les peint un par un, au pinceau. On y retrouve la vie de Pointe-Noire, comme ses taxis bleus.</p><p><a class="insta" href="https://www.instagram.com/notescongo/" target="_blank" rel="noopener">Instagram : @notescongo</a></p><p class="suite">Son épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="personne" data-grand="images/web/rencontre-maman-danielle.webp" data-titre="Maman Danielle"><span class="cadre"><img src="images/web/rencontre-maman-danielle.webp" width="1000" height="1250" alt="Illustration : maman Danielle, en robe rouge" loading="lazy" /></span><h3>Maman Danielle</h3><p>Vendeuse de beignets</p><button type="button" class="ouvrir" aria-label="Faire connaissance avec Maman Danielle">Faire connaissance</button><div class="geste-texte" hidden><p>De six heures du matin à dix heures du soir, Maman Danielle prépare des beignets. Quatre jours par semaine.</p><p>Avant, elle vendait au marché. Depuis trois ans, elle pétrit sa pâte, la laisse reposer, puis plonge ses beignets un par un dans l'huile bien chaude : nature, à la banane, ou en pâte à choux.</p><p>La pâte à choux, elle me l'a fait essayer. Je l'ai tournée et fait frire à côté d'elle.</p><p class="suite">Son épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
         </ul>
       </section>
 
       <section class="galerie" id="savoir-faire">
         <p class="etiquette">En images</p>
         <h2>Les gestes et les savoir-faire</h2>
-        <p class="galerie-intro">Des illustrations créées à partir des images tournées à Pointe-Noire et aux alentours.</p>
+        <p class="galerie-intro">Des illustrations créées à partir des images tournées à Pointe-Noire et aux alentours. Clique sur une image pour découvrir son histoire.</p>
         <ul class="galerie-grille">
-          <li class="carte-image"><button type="button" data-grand="images/galerie/sculpture.jpg" data-titre="La sculpture"><img src="images/web/sculpture.webp" width="760" height="950" alt="Les mains du sculpteur râpent une tortue en bois, au milieu des copeaux" loading="lazy" style="--cadre:50% 60%" /><span aria-hidden="true">La sculpture</span></button></li>
-          <li class="carte-image"><button type="button" data-grand="images/galerie/vannerie.jpg" data-titre="La vannerie"><img src="images/web/vannerie.webp" width="760" height="950" alt="Amandine assise, en train de tresser un panier" loading="lazy" style="--cadre:50% 18%" /><span aria-hidden="true">La vannerie</span></button></li>
-          <li class="carte-image"><button type="button" data-grand="images/galerie/peinture.jpg" data-titre="La peinture"><img src="images/web/peinture.webp" width="760" height="950" alt="Victoire trempe son pinceau dans les couleurs, une petite pièce peinte dans l'autre main" loading="lazy" style="--cadre:40% 50%" /><span aria-hidden="true">La peinture</span></button></li>
-          <li class="carte-image"><button type="button" data-grand="images/galerie/maboke.jpg" data-titre="Le maboké"><img src="images/web/maboke.webp" width="760" height="950" alt="Des mains tiennent un maboké, un plat enveloppé dans des feuilles" loading="lazy" style="--cadre:40% 45%" /><span aria-hidden="true">Le maboké</span></button></li>
-          <li class="carte-image"><button type="button" data-grand="images/galerie/couture.jpg" data-titre="La couture"><img src="images/web/couture.webp" width="760" height="950" alt="Une main guide un tissu jaune sous l'aiguille d'une machine à coudre" loading="lazy" style="--cadre:36% 60%" /><span aria-hidden="true">La couture</span></button></li>
-          <li class="carte-image"><button type="button" data-grand="images/galerie/tambours.jpg" data-titre="Les tambours"><img src="images/web/tambours.webp" width="760" height="950" alt="Un groupe joue du tambour et danse sur la plage au coucher du soleil" loading="lazy" style="--cadre:50% 62%" /><span aria-hidden="true">Les tambours</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/sculpture.jpg" data-titre="La sculpture"><img src="images/web/sculpture.webp" width="760" height="950" alt="Les mains du sculpteur râpent une tortue en bois, au milieu des copeaux" loading="lazy" style="--cadre:50% 60%" /><span aria-hidden="true">La sculpture<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Sous la râpe, une tortue apparaît.</p><p>Papa Alphonse l'a d'abord dessinée sur le bois, puis taillée. Ici, il lui donne ses formes arrondies.</p><p>Il travaille le bilinga, un bois dur et doré des forêts d'Afrique centrale. Du morceau brut à la tortue finie, il lui faut trois à quatre heures.</p><p class="suite">L'épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/vannerie.jpg" data-titre="La vannerie"><img src="images/web/vannerie.webp" width="760" height="950" alt="Amandine assise, en train de tresser un panier" loading="lazy" style="--cadre:50% 18%" /><span aria-hidden="true">La vannerie<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Ici, c'est moi qui essaie ! Et je peux te dire que ça ne s'improvise pas.</p><p>Papa Marc, vannier depuis au moins quarante ans, m'a montré comment faire. On prépare d'abord les tiges qui partent du centre, puis on passe la liane dessus, dessous, en tournant.</p><p>Il fabrique des paniers, mais aussi le zebilamba, un petit tabouret traditionnel.</p><p class="suite">L'épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/peinture.jpg" data-titre="La peinture"><img src="images/web/peinture.webp" width="760" height="950" alt="Victoire trempe son pinceau dans les couleurs, une petite pièce peinte dans l'autre main" loading="lazy" style="--cadre:40% 50%" /><span aria-hidden="true">La peinture<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Une touche de couleur après l'autre, un souvenir du Congo prend forme.</p><p>Dans la main de Victoire, un petit magnet en argile. Elle les peint un par un, au pinceau. Tout se joue sur quelques centimètres, alors chaque geste compte.</p><p class="suite">L'épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/maboke.jpg" data-titre="Le maboké"><img src="images/web/maboke.webp" width="760" height="950" alt="Des mains tiennent un maboké, un plat enveloppé dans des feuilles" loading="lazy" style="--cadre:40% 45%" /><span aria-hidden="true">Le maboké<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Un repas dans un paquet de feuilles.</p><p>Son nom le dit déjà. En lingala, une langue parlée au Congo, « liboké » veut dire « paquet », et « maboké », des paquets. Dedans, il y a surtout du poisson d'eau douce, bien assaisonné, qui cuit doucement sur la braise. Les feuilles gardent le jus et parfument le poisson.</p><p>Je l'ai découvert à Fouta, un village au sud de Pointe-Noire, dans une région de lacs et de rivières. C'est la spécialité du village.</p><p class="suite">L'épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/couture.jpg" data-titre="La couture"><img src="images/web/couture.webp" width="760" height="950" alt="Une main guide un tissu jaune sous l'aiguille d'une machine à coudre" loading="lazy" style="--cadre:36% 60%" /><span aria-hidden="true">La couture<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Les pieds donnent le rythme, les mains guident le tissu.</p><p>Sacré est couturier à Pointe-Noire, et il coud sur une machine à pédale. Cette machine, c'était celle de son père.</p><p>Des années plus tard, elle coud toujours.</p><p class="suite">L'épisode est en préparation. <a class="insta" href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener">Abonne-toi sur YouTube pour le voir</a></p></div></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/tambours.jpg" data-titre="Les tambours"><img src="images/web/tambours.webp" width="760" height="950" alt="Un joueur de tambour sur la plage, entouré d’un danseur en jupe de raphia et de deux musiciens" loading="lazy" style="--cadre:50% 50%" /><span aria-hidden="true">Les tambours<small>Lire son histoire</small></span></button><div class="geste-texte" hidden><p>Le dimanche, en fin de journée, la Côte Sauvage se remplit. C'est le grand rendez-vous des Ponténégrins.</p><p>Ce jour-là, au milieu de la foule, des tambours ont commencé à jouer. C'était une troupe venue de Brazzaville, la capitale. Les danseurs se sont lancés, et la plage est devenue une scène.</p><p class="suite">Cette scène est dans l'épisode 1. <a class="insta" href="https://youtu.be/jDJyzRAXynM" target="_blank" rel="noopener">Voir l'épisode sur la Côte Sauvage</a></p></div></li>
         </ul>
       </section>
 
@@ -209,7 +207,9 @@
           <ul id="lieux"></ul>
           <p class="legende"><span><i class="pastille" style="--c:#1F4D3A"></i>Lieu filmé</span><span><i class="pastille" style="--c:#E8A93C"></i>Site culturel</span><span><i class="pastille" style="--c:#C1602D"></i>Patrimoine</span></p>
         </div>
-        <div id="map" role="region" aria-label="Carte de Pointe-Noire"></div>
+        <div id="map" role="region" aria-label="Carte de Pointe-Noire">
+          <div class="carte-accord"><button type="button" class="bouton bouton--vert">Afficher la carte</button><p>En l'affichant, ou en cliquant sur un lieu, tu acceptes que ton adresse IP soit transmise à OpenStreetMap. <a href="confidentialite.html">En savoir plus</a></p></div>
+        </div>
       </section>
 
       <section class="partenaire" id="partenaire">
@@ -226,68 +226,16 @@
       <a class="contact-mail" href="mailto:contact@decouvrelecongo.com">contact@decouvrelecongo.com</a>
       </div>
       <div class="pied">
-        <a class="pied-prod" href="https://duclosagency.lu" target="_blank" rel="noopener"><img src="images/logos/da-studio-blanc.png" alt="" />Une production DA Studio</a>
+        <a class="pied-prod" href="https://www.instagram.com/duclosagencystudio/" target="_blank" rel="noopener"><img src="images/logos/da-studio-blanc.png" alt="" />Une production DA Studio</a>
         <span>© 2026 Amandine Découvre le Congo</span>
+        <nav class="pied-liens" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></nav>
       </div>
     </footer>
 
-    <dialog class="visionneuse" aria-label="Illustration agrandie">
+    <dialog class="visionneuse" aria-label="L'histoire du geste">
       <img src="images/web/favicon-48.png" alt="" />
-      <div class="visionneuse-bas"><p></p><div class="actions"><button type="button" data-pas="-1">Précédente</button><button type="button" data-pas="1">Suivante</button><button type="button" data-fermer>Fermer</button></div></div>
+      <div class="visionneuse-bas"><h3></h3><div class="visionneuse-texte"></div><div class="actions"><button type="button" data-pas="-1">Précédente</button><button type="button" data-pas="1">Suivante</button><button type="button" data-fermer>Fermer</button></div></div>
     </dialog>
 
-    <script>
-      // Menu mobile
-      const menu = document.getElementById('menu'), mb = document.querySelector('.menu-bouton');
-      const basculer = o => { menu.classList.toggle('ouvert', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Fermer' : 'Menu'; };
-      mb.addEventListener('click', () => basculer(!menu.classList.contains('ouvert')));
-      menu.addEventListener('click', e => e.target.closest('a') && basculer(false));
-
-      // Voir une peinture en entier
-      const panneaux = [...document.querySelectorAll('.carte-image')], vue = document.querySelector('.visionneuse');
-      let courant = 0;
-      const montrer = i => {
-        courant = (i + panneaux.length) % panneaux.length;
-        const b = panneaux[courant].firstElementChild, s = b.querySelector('img'), d = vue.querySelector('img');
-        d.src = b.dataset.grand; d.alt = s.alt; vue.querySelector('p').textContent = b.dataset.titre;
-      };
-      panneaux.forEach((li, i) => {
-        const b = li.firstElementChild;
-        b.addEventListener('click', () => { montrer(i); vue.showModal(); });
-      });
-      vue.addEventListener('click', e => {
-        const b = e.target.closest('button'); if (!b) return;
-        'fermer' in b.dataset ? vue.close() : montrer(courant + Number(b.dataset.pas));
-      });
-      vue.addEventListener('keydown', e => { if (e.key === 'ArrowRight') montrer(courant + 1); if (e.key === 'ArrowLeft') montrer(courant - 1); });
-
-      // Carte
-      window.addEventListener('load', () => {
-        if (typeof L === 'undefined') return;
-        const lieux = [
-          { lat: -4.8156, lng: 11.8506, name: "La Côte Sauvage", desc: "La grande plage de Pointe-Noire, face à l'Atlantique. Le lieu de l'épisode 1.", color: '#1F4D3A', cat: 'green' },
-          { lat: -4.7404, lng: 11.8742, name: "Tchiali", desc: "Le quartier où Amandine a rencontré les Sapeurs.", color: '#1F4D3A', cat: 'green' },
-          { lat: -4.767, lng: 11.8732, name: "Loandjili", desc: "Le quartier des Toumbas, les grillades de rue du soir.", color: '#1F4D3A', cat: 'green' },
-          { lat: -4.7939, lng: 11.8727, name: "Le marché Oui", desc: "Un marché du quartier OCH, filmé pour la série.", color: '#1F4D3A', cat: 'green' },
-          { lat: -4.7873, lng: 11.864, name: "Le Cercle Africain", desc: "Musée consacré à l'histoire et à la culture de la région.", color: '#E8A93C', cat: 'gold' },
-          { lat: -4.8013, lng: 11.8402, name: "La gare de Pointe-Noire", desc: "La gare du chemin de fer Congo-Océan (CFCO).", color: '#C1602D', cat: 'terracotta' },
-        ];
-        const map = L.map('map', { scrollWheelZoom: false });
-        map.attributionControl.setPrefix(false);
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19 }).addTo(map);
-        map.fitBounds(lieux.map(l => [l.lat, l.lng]), { padding: [50, 50] });
-        new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById('map'));
-        const liste = document.getElementById('lieux');
-        lieux.forEach(l => {
-          const m = L.circleMarker([l.lat, l.lng], { radius: 11, color: '#F7F1E6', weight: 3, fillColor: l.color, fillOpacity: 1 }).addTo(map).bindPopup(`<strong>${l.name}</strong>${l.desc}`);
-          const li = document.createElement('li'), b = document.createElement('button');
-          b.type = 'button'; b.setAttribute('aria-pressed', 'false');
-          b.innerHTML = `<i class="pastille" style="--c:${l.color}"></i>${l.name}`;
-          b.addEventListener('click', () => { map.setView([l.lat, l.lng], 14); m.openPopup(); });
-          m.on('popupopen', () => b.setAttribute('aria-pressed', 'true')).on('popupclose', () => b.setAttribute('aria-pressed', 'false'));
-          li.append(b); liste.append(li);
-        });
-      });
-    </script>
   </body>
 </html>

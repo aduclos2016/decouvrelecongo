@@ -72,14 +72,23 @@
     var id = isAvailable(item) ? youtubeId(item.lienYoutube) : null;
 
     if (id) {
-      var frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id);
-      frame.title = 'Teaser : ' + item.titre;
-      frame.loading = 'lazy';
-      frame.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      frame.allowFullscreen = true;
-      media.appendChild(frame);
+      // Rien n'est demandé à YouTube avant le clic
+      var play = el('button', 'ep-play');
+      play.type = 'button';
+      play.setAttribute('aria-label', 'Lancer le teaser : ' + item.titre);
+      play.appendChild(buildImage(item));
+      play.appendChild(el('span', 'ep-play-icone'));
+      play.addEventListener('click', function () {
+        var frame = document.createElement('iframe');
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1';
+        frame.title = 'Teaser : ' + item.titre;
+        frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture; web-share';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allowFullscreen = true;
+        play.replaceWith(frame);
+        frame.focus();
+      });
+      media.appendChild(play);
     } else if (isAvailable(item) && item.lienYoutube) {
       var link = el('a', 'ep-teaser-cover-link');
       link.href = item.lienYoutube;
@@ -97,6 +106,13 @@
     text.appendChild(el('span', 'ep-teaser-kicker', 'Le teaser'));
     text.appendChild(el('h3', 'ep-teaser-title', item.titre));
     text.appendChild(el('p', 'ep-teaser-desc', item.description));
+    if (id) {
+      var note = el('p', 'ep-teaser-note', 'En lançant la vidéo, tu acceptes que YouTube reçoive des données sur ton appareil. ');
+      var plus = el('a', null, 'En savoir plus');
+      plus.href = 'confidentialite.html';
+      note.appendChild(plus);
+      text.appendChild(note);
+    }
 
     block.appendChild(media);
     block.appendChild(text);
