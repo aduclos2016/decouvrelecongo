@@ -1,0 +1,4 @@
+# Fichiers à ne pas publier avec le site
+exclude:
+  - CLAUDE.md
+  - README.md

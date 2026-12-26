@@ -1,0 +1,46 @@
+[
+  {
+    "type": "teaser",
+    "numero": 0,
+    "titre": "Amandine Découvre le Congo",
+    "description": "Une première immersion à Pointe-Noire, à la rencontre de celles et ceux qui font vivre l'art, la culture et le savoir-faire du Congo.",
+    "image": "images/episodes/teaser.jpg",
+    "alt": "Miniature du teaser « Bienvenue au Congo » : Amandine et un panier en vannerie",
+    "statut": "disponible",
+    "lienYoutube": "https://youtu.be/rLM3VT6FBEo",
+    "datePublication": "2026-11-15"
+  },
+  {
+    "type": "episode",
+    "numero": 1,
+    "titre": "La Côte Sauvage",
+    "description": "Sur la plage de Pointe-Noire, la culture se vit en plein air : musique, danse, artisanat et commerce de rue, du matin jusqu'au coucher du soleil.",
+    "image": "images/episodes/cote-sauvage.jpg",
+    "alt": "Miniature de l'épisode 1, La Côte Sauvage : deux musiciens à la guitare sous un parasol",
+    "statut": "disponible",
+    "lienYoutube": "https://youtu.be/jDJyzRAXynM",
+    "datePublication": "2026-11-29"
+  },
+  {
+    "type": "episode",
+    "numero": 2,
+    "titre": "Les Sapeurs",
+    "description": "À la rencontre des membres de la SAPE (Société des Ambianceurs et des Personnes Élégantes) et de leur rapport singulier à l'élégance comme art de vivre.",
+    "image": "images/episodes/sapeurs.jpg",
+    "alt": "Miniature de l'épisode 2, Les Sapeurs : cinq sapeurs en tenue, illustrés",
+    "statut": "bientot",
+    "lienYoutube": "",
+    "datePublication": ""
+  },
+  {
+    "type": "episode",
+    "numero": 3,
+    "titre": "Les Toumbas",
+    "description": "À la nuit tombée, dans le quartier de Loandjili à Pointe-Noire, les feux de bois s'allument au bord de la rue. Rencontre avec deux grilleurs qui préparent les toumbas, les grillades de rue.",
+    "image": "images/episodes/toumbas.jpg",
+    "alt": "Miniature de l'épisode 3, Les Toumbas : des brochettes qui grillent sur un tonneau, au feu de bois",
+    "statut": "bientot",
+    "lienYoutube": "",
+    "datePublication": ""
+  }
+]

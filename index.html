@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amandine Découvre le Congo | Art, culture et savoir-faire à Pointe-Noire</title>
+    <meta name="description" content="Une série documentaire à Pointe-Noire, en République du Congo : sculpteurs, vanniers, sapeurs, cuisine de rue. Découvre le teaser et les épisodes." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://decouvrelecongo.com/" />
+    <meta name="theme-color" content="#1F4D3A" />
+
+    <!-- Aperçu lors d'un partage (WhatsApp, Facebook, Instagram, X) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Amandine Découvre le Congo" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://decouvrelecongo.com/" />
+    <meta property="og:title" content="Amandine Découvre le Congo | Art, culture et savoir-faire à Pointe-Noire" />
+    <meta property="og:description" content="Une série documentaire à Pointe-Noire, en République du Congo : sculpteurs, vanniers, sapeurs, cuisine de rue. Découvre le teaser et les épisodes." />
+    <meta property="og:image" content="https://decouvrelecongo.com/images/web/partage-amandine-decouvre-le-congo.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo Amandine découvre le Congo sur fond peint vert, ocre et terracotta" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://decouvrelecongo.com/#website",
+      "url": "https://decouvrelecongo.com/",
+      "name": "Amandine Découvre le Congo",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://decouvrelecongo.com/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://decouvrelecongo.com/#org",
+      "name": "Amandine Découvre le Congo",
+      "url": "https://decouvrelecongo.com/",
+      "logo": "https://decouvrelecongo.com/images/web/logo-512.png",
+      "email": "contact@decouvrelecongo.com",
+      "founder": {
+        "@id": "https://decouvrelecongo.com/#amandine"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Duclos Agency",
+        "url": "https://duclosagency.lu"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@decouvrelecongo",
+        "https://www.instagram.com/decouvrelecongo",
+        "https://www.tiktok.com/@decouvrelecongo"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://decouvrelecongo.com/#amandine",
+      "name": "Amandine Duclos",
+      "jobTitle": "Créatrice de la série"
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "@id": "https://decouvrelecongo.com/#serie",
+      "name": "Amandine Découvre le Congo",
+      "description": "Une série documentaire à Pointe-Noire, en République du Congo : sculpteurs, vanniers, sapeurs, cuisine de rue. Découvre le teaser et les épisodes.",
+      "url": "https://decouvrelecongo.com/",
+      "image": "https://decouvrelecongo.com/images/web/partage-amandine-decouvre-le-congo.jpg",
+      "inLanguage": "fr",
+      "genre": [
+        "Documentaire",
+        "Culture"
+      ],
+      "creator": {
+        "@id": "https://decouvrelecongo.com/#amandine"
+      },
+      "publisher": {
+        "@id": "https://decouvrelecongo.com/#org"
+      },
+      "about": {
+        "@type": "City",
+        "name": "Pointe-Noire",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "République du Congo"
+        }
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="icon" type="image/png" sizes="48x48" href="images/web/favicon-48.png" />
+    <link rel="apple-touch-icon" href="images/web/apple-touch-icon.png" />
+    <link rel="preload" as="image" type="image/webp" href="images/web/fond-banniere.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bevan&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="episodes.js" defer></script>
+  </head>
+  <body>
+    <a class="vers-contenu" href="#contenu">Aller au contenu</a>
+    <header class="entete">
+      <a class="entete-logo" href="#accueil" aria-label="Accueil Amandine Découvre le Congo"><img src="images/web/logo-amandine-decouvre-le-congo.webp" alt="" /></a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <a href="#projet">Qui suis-je</a>
+        <a href="#episodes">Épisodes</a>
+        <a href="#rencontres">Rencontres</a>
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#pointe-noire">Pointe-Noire</a>
+        <a href="#suivre">Suivre</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section class="accueil" id="accueil">
+        <div class="accueil-texte">
+          <h1><img src="images/web/logo-amandine-decouvre-le-congo.webp" width="1500" height="519" alt="Amandine découvre le Congo" /></h1>
+          <p>Une série documentaire tournée à Pointe-Noire, en République du Congo. Ici, la culture ne se visite pas. Elle se vit.</p>
+          <div class="actions">
+            <a class="bouton" href="#episodes-teaser"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Regarder le teaser</a>
+            <a class="bouton bouton--creux" href="#episodes">Voir les épisodes</a>
+          </div>
+        </div>
+        <div class="accueil-images" aria-hidden="true">
+          <img width="760" height="950" style="object-position:28% 45%" src="images/web/peinture.webp" alt="Victoire trempe son pinceau dans les couleurs" />
+          <img width="760" height="950" style="object-position:38% 60%" src="images/web/sculpture.webp" alt="Les mains du sculpteur râpent une tortue en bois" />
+          <img width="760" height="950" style="object-position:30% 45%" src="images/web/maboke.webp" alt="Des mains tiennent un maboké enveloppé dans des feuilles" />
+        </div>
+      </section>
+
+      <section class="teaser" id="teaser" aria-label="Le teaser">
+        <div id="episodes-teaser"></div>
+      </section>
+
+      <section class="projet" id="projet">
+        <figure class="projet-photo">
+          <img src="images/web/vannerie.webp" width="1122" height="1402" alt="Illustration : Amandine en train de tresser un panier" loading="lazy" />
+        </figure>
+        <div class="projet-texte">
+          <h2>Moi, c'est Amandine</h2>
+          <p>Je suis passionnée de cuisine et d'art. J'ai créé cette série pour mettre en avant l'art et la culture de la République du Congo.</p>
+          <p>À Pointe-Noire, j'ai rencontré des artisans, des artistes et des cuisinières. Je les ai filmés au travail, et ils racontent leur métier et leur histoire.</p>
+        </div>
+      </section>
+
+      <section class="episodes" id="episodes">
+        <h2 id="les-episodes">Les épisodes</h2>
+        <div class="episodes-grid" id="episodes-grid"></div>
+        <noscript><ul><li><strong>Teaser : Amandine Découvre le Congo</strong>. Une première immersion à Pointe-Noire, à la rencontre de celles et ceux qui font vivre l'art, la culture et le savoir-faire du Congo.</li><li><strong>Épisode 1 : La Côte Sauvage</strong>. Sur la plage de Pointe-Noire, la culture se vit en plein air : musique, danse, artisanat et commerce de rue, du matin jusqu'au coucher du soleil.</li><li><strong>Épisode 2 : Les Sapeurs</strong>. À la rencontre des membres de la SAPE (Société des Ambianceurs et des Personnes Élégantes) et de leur rapport singulier à l'élégance comme art de vivre.</li><li><strong>Épisode 3 : Les Toumbas</strong>. À la nuit tombée, dans le quartier de Loandjili à Pointe-Noire, les feux de bois s'allument au bord de la rue. Rencontre avec deux grilleurs qui préparent les toumbas, les grillades de rue.</li></ul><p><a href="https://www.youtube.com/@decouvrelecongo">Voir la chaîne YouTube</a></p></noscript>
+      </section>
+
+      <section class="suivre" id="suivre">
+        <h2>Abonne-toi pour ne pas rater la suite</h2>
+        <a href="https://www.youtube.com/@decouvrelecongo" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="40" height="40"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><div><strong>YouTube</strong><span>Les épisodes complets</span></div></a>
+        <a href="https://www.instagram.com/decouvrelecongo" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="40" height="40"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg><div><strong>Instagram</strong><span>Les rencontres et les coulisses</span></div></a>
+        <a href="https://www.tiktok.com/@decouvrelecongo" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="40" height="40"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><div><strong>TikTok</strong><span>La série en format court</span></div></a>
+      </section>
+
+      <section class="rencontres" id="rencontres">
+        <h2>Les rencontres</h2>
+        <p class="rencontres-intro">Quelques personnes que j'ai filmées à Pointe-Noire.</p>
+        <ul>
+          <li><img src="images/web/rencontre-papa-alphonse.webp" width="1000" height="1250" alt="Illustration : papa Alphonse taille une pièce de bois dans son atelier" loading="lazy" /><h3>Papa Alphonse</h3><p>Sculpteur sur bois</p></li>
+          <li><img src="images/web/rencontre-victoire.webp" width="1000" height="1250" alt="Illustration : Victoire sourit devant une peinture murale colorée" loading="lazy" /><h3>Victoire</h3><p>Artiste visuelle</p></li>
+          <li><img src="images/web/rencontre-maman-danielle.webp" width="1000" height="1250" alt="Illustration : maman Danielle, en robe rouge" loading="lazy" /><h3>Maman Danielle</h3><p>Vendeuse de beignets</p></li>
+        </ul>
+      </section>
+
+      <section class="galerie" id="savoir-faire">
+        <p class="etiquette">En images</p>
+        <h2>Les gestes et les savoir-faire</h2>
+        <p class="galerie-intro">Des illustrations créées à partir des images tournées à Pointe-Noire et aux alentours.</p>
+        <ul class="galerie-grille">
+          <li class="carte-image"><button type="button" data-grand="images/galerie/sculpture.jpg" data-titre="La sculpture"><img src="images/web/sculpture.webp" width="760" height="950" alt="Les mains du sculpteur râpent une tortue en bois, au milieu des copeaux" loading="lazy" style="--cadre:50% 60%" /><span aria-hidden="true">La sculpture</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/vannerie.jpg" data-titre="La vannerie"><img src="images/web/vannerie.webp" width="760" height="950" alt="Amandine assise, en train de tresser un panier" loading="lazy" style="--cadre:50% 18%" /><span aria-hidden="true">La vannerie</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/peinture.jpg" data-titre="La peinture"><img src="images/web/peinture.webp" width="760" height="950" alt="Victoire trempe son pinceau dans les couleurs, une petite pièce peinte dans l'autre main" loading="lazy" style="--cadre:40% 50%" /><span aria-hidden="true">La peinture</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/maboke.jpg" data-titre="Le maboké"><img src="images/web/maboke.webp" width="760" height="950" alt="Des mains tiennent un maboké, un plat enveloppé dans des feuilles" loading="lazy" style="--cadre:40% 45%" /><span aria-hidden="true">Le maboké</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/couture.jpg" data-titre="La couture"><img src="images/web/couture.webp" width="760" height="950" alt="Une main guide un tissu jaune sous l'aiguille d'une machine à coudre" loading="lazy" style="--cadre:36% 60%" /><span aria-hidden="true">La couture</span></button></li>
+          <li class="carte-image"><button type="button" data-grand="images/galerie/tambours.jpg" data-titre="Les tambours"><img src="images/web/tambours.webp" width="760" height="950" alt="Un groupe joue du tambour et danse sur la plage au coucher du soleil" loading="lazy" style="--cadre:50% 62%" /><span aria-hidden="true">Les tambours</span></button></li>
+        </ul>
+      </section>
+
+      <section class="ville" id="pointe-noire">
+        <div class="ville-image" role="img" aria-label="Illustration de la place I love Pointe-Noire au coucher du soleil"></div>
+        <div class="ville-texte">
+          <h2>Pointe-Noire, ville d'art et de savoir-faire</h2>
+          <p class="ville-intro">C'est la deuxième ville de la République du Congo, sur la côte atlantique. Pleine de vie, d'artistes et de traditions.</p>
+          <div class="ville-faits">
+            <div><h3>Pleine d'artistes</h3><p>Sculpteurs, peintres, vanniers, créateurs : ici, les gens créent, transmettent, inventent.</p></div>
+            <div><h3>Une ville née du chemin de fer</h3><p>Pointe-Noire s'est développée autour de son port et de la ligne Congo-Océan, qui la relie à Brazzaville.</p></div>
+            <div><h3>Ouverte sur l'océan</h3><p>Une ville côtière, avec sa grande plage, la Côte Sauvage.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="carte" id="carte">
+        <div class="carte-liste">
+          <h2>Les lieux de la série</h2>
+          <ul id="lieux"></ul>
+          <p class="legende"><span><i class="pastille" style="--c:#1F4D3A"></i>Lieu filmé</span><span><i class="pastille" style="--c:#E8A93C"></i>Site culturel</span><span><i class="pastille" style="--c:#C1602D"></i>Patrimoine</span></p>
+        </div>
+        <div id="map" role="region" aria-label="Carte de Pointe-Noire"></div>
+      </section>
+
+      <section class="partenaire" id="partenaire">
+        <img src="images/logo%20lawanda%20tourjpeg.jpeg" alt="Logo Lawanda Tours" />
+        <div><h2>Avec le soutien de Lawanda Tours</h2><p>Spécialiste des voyages et découvertes en République du Congo, Lawanda Tours accompagne le projet et partage sa vision d'une culture vivante et accessible.</p></div>
+        <a class="bouton" href="https://lawandatours.com/" target="_blank" rel="noopener">Visiter leur site</a>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="contact-haut">
+      <h2>Une question ?<br />Un partenariat ?</h2>
+      <p>Journaliste, partenaire, diffuseur ou simplement curieux du projet : écris-moi.</p>
+      <a class="contact-mail" href="mailto:contact@decouvrelecongo.com">contact@decouvrelecongo.com</a>
+      </div>
+      <div class="pied">
+        <a class="pied-prod" href="https://duclosagency.lu" target="_blank" rel="noopener"><img src="images/logos/da-studio-blanc.png" alt="" />Une production DA Studio</a>
+        <span>© 2026 Amandine Découvre le Congo</span>
+      </div>
+    </footer>
+
+    <dialog class="visionneuse" aria-label="Illustration agrandie">
+      <img src="images/web/favicon-48.png" alt="" />
+      <div class="visionneuse-bas"><p></p><div class="actions"><button type="button" data-pas="-1">Précédente</button><button type="button" data-pas="1">Suivante</button><button type="button" data-fermer>Fermer</button></div></div>
+    </dialog>
+
+    <script>
+      // Menu mobile
+      const menu = document.getElementById('menu'), mb = document.querySelector('.menu-bouton');
+      const basculer = o => { menu.classList.toggle('ouvert', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Fermer' : 'Menu'; };
+      mb.addEventListener('click', () => basculer(!menu.classList.contains('ouvert')));
+      menu.addEventListener('click', e => e.target.closest('a') && basculer(false));
+
+      // Voir une peinture en entier
+      const panneaux = [...document.querySelectorAll('.carte-image')], vue = document.querySelector('.visionneuse');
+      let courant = 0;
+      const montrer = i => {
+        courant = (i + panneaux.length) % panneaux.length;
+        const b = panneaux[courant].firstElementChild, s = b.querySelector('img'), d = vue.querySelector('img');
+        d.src = b.dataset.grand; d.alt = s.alt; vue.querySelector('p').textContent = b.dataset.titre;
+      };
+      panneaux.forEach((li, i) => {
+        const b = li.firstElementChild;
+        b.addEventListener('click', () => { montrer(i); vue.showModal(); });
+      });
+      vue.addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        'fermer' in b.dataset ? vue.close() : montrer(courant + Number(b.dataset.pas));
+      });
+      vue.addEventListener('keydown', e => { if (e.key === 'ArrowRight') montrer(courant + 1); if (e.key === 'ArrowLeft') montrer(courant - 1); });
+
+      // Carte
+      window.addEventListener('load', () => {
+        if (typeof L === 'undefined') return;
+        const lieux = [
+          { lat: -4.8156, lng: 11.8506, name: "La Côte Sauvage", desc: "La grande plage de Pointe-Noire, face à l'Atlantique. Le lieu de l'épisode 1.", color: '#1F4D3A', cat: 'green' },
+          { lat: -4.7404, lng: 11.8742, name: "Tchiali", desc: "Le quartier où Amandine a rencontré les Sapeurs.", color: '#1F4D3A', cat: 'green' },
+          { lat: -4.767, lng: 11.8732, name: "Loandjili", desc: "Le quartier des Toumbas, les grillades de rue du soir.", color: '#1F4D3A', cat: 'green' },
+          { lat: -4.7939, lng: 11.8727, name: "Le marché Oui", desc: "Un marché du quartier OCH, filmé pour la série.", color: '#1F4D3A', cat: 'green' },
+          { lat: -4.7873, lng: 11.864, name: "Le Cercle Africain", desc: "Musée consacré à l'histoire et à la culture de la région.", color: '#E8A93C', cat: 'gold' },
+          { lat: -4.8013, lng: 11.8402, name: "La gare de Pointe-Noire", desc: "La gare du chemin de fer Congo-Océan (CFCO).", color: '#C1602D', cat: 'terracotta' },
+        ];
+        const map = L.map('map', { scrollWheelZoom: false });
+        map.attributionControl.setPrefix(false);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19 }).addTo(map);
+        map.fitBounds(lieux.map(l => [l.lat, l.lng]), { padding: [50, 50] });
+        new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById('map'));
+        const liste = document.getElementById('lieux');
+        lieux.forEach(l => {
+          const m = L.circleMarker([l.lat, l.lng], { radius: 11, color: '#F7F1E6', weight: 3, fillColor: l.color, fillOpacity: 1 }).addTo(map).bindPopup(`<strong>${l.name}</strong>${l.desc}`);
+          const li = document.createElement('li'), b = document.createElement('button');
+          b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+          b.innerHTML = `<i class="pastille" style="--c:${l.color}"></i>${l.name}`;
+          b.addEventListener('click', () => { map.setView([l.lat, l.lng], 14); m.openPopup(); });
+          m.on('popupopen', () => b.setAttribute('aria-pressed', 'true')).on('popupclose', () => b.setAttribute('aria-pressed', 'false'));
+          li.append(b); liste.append(li);
+        });
+      });
+    </script>
+  </body>
+</html>
