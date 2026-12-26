@@ -178,7 +178,9 @@ button { font: inherit; color: inherit; }
 .visionneuse h3::after { content: ""; display: block; width: 72px; height: 6px; margin: 18px 0 22px; background: var(--ocre); }
 .visionneuse-texte { max-width: 34em; }
 .visionneuse-texte p:first-child { font-size: 1.18rem; font-weight: 600; line-height: 1.45; }
-.visionneuse-texte .suite { padding-top: 14px; border-top: 1px solid rgba(247, 239, 227, .3); }
+.visionneuse-texte .suite { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(247, 239, 227, .3); }
+.visionneuse .suite .insta { display: block; width: fit-content; margin-top: 16px; padding: 13px 22px; border-radius: 10px; background: var(--ocre); color: var(--vert-nuit); font-weight: 600; line-height: 1.35; text-decoration: none; }
+.visionneuse .suite .insta:hover { background: var(--creme); }
 .visionneuse-texte p { margin: 0 0 1em; font-size: 1.0625rem; line-height: 1.65; }
 .visionneuse .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .carte-image small { display: block; margin-top: 8px; font: 600 .95rem/1.2 var(--texte); text-decoration: underline; text-underline-offset: 4px; }
@@ -254,12 +256,14 @@ button { font: inherit; color: inherit; }
 @media (max-width: 700px) {
   .visionneuse[open] { grid-template-columns: minmax(0, 1fr); grid-template-rows: 42dvh minmax(0, 1fr); }
   .visionneuse img { height: 42dvh; padding: 14px 14px 0; }
-  .visionneuse-bas { height: auto; min-height: 0; justify-content: flex-start; padding: 18px 20px 24px; }
+  .visionneuse-bas { height: auto; min-height: 0; justify-content: flex-start; padding: 22px 20px 0; }
+  .visionneuse .actions { position: sticky; bottom: 0; flex-wrap: nowrap; margin: auto -20px 0; padding: 12px 20px calc(14px + env(safe-area-inset-bottom)); background: var(--vert-nuit); border-top: 1px solid rgba(247, 239, 227, .2); }
+  .visionneuse .actions button { flex: 1; }
+  .visionneuse-texte { padding-bottom: 20px; }
   .visionneuse h3::after { margin: 12px 0 14px; }
   .visionneuse-texte p { font-size: 1rem; line-height: 1.55; }
   .visionneuse-texte p:first-child { font-size: 1.12rem; }
-  .visionneuse button { padding: 0 13px; }
-  .visionneuse [data-fermer] { position: fixed; top: 12px; right: 12px; background: var(--vert-nuit); }
+  .visionneuse button { padding: 0 8px; }
   .carte-image small { font-size: .82rem; }
 }
 
