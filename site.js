@@ -36,6 +36,7 @@ document.addEventListener('touchstart', () => {}, { passive: true });
     { lat: -4.767, lng: 11.8732, name: "Loandjili", desc: "Le quartier des toumbas, les grillades de rue du soir.", color: '#1F4D3A', cat: 'green' },
     { lat: -4.7939, lng: 11.8727, name: "Le marché du Oui", desc: "Un marché du quartier OCH, filmé pour la série.", color: '#1F4D3A', cat: 'green' },
     { lat: -4.7873, lng: 11.864, name: "Le Cercle Africain", desc: "Musée consacré à l'histoire et à la culture de la région.", color: '#E8A93C', cat: 'gold' },
+    { lat: -4.7952, lng: 11.8402, name: "Le Cercle civil", desc: "Un bâtiment historique de la fin des années 1930, près du port.", color: '#C1602D', cat: 'terracotta' },
     { lat: -4.8013, lng: 11.8402, name: "La gare de Pointe-Noire", desc: "La gare du chemin de fer Congo-Océan (CFCO).", color: '#C1602D', cat: 'terracotta' },
   ];
   const zone = document.getElementById('map'), liste = document.getElementById('lieux');
