@@ -181,8 +181,8 @@
 
   function showError() {
     var msg = el('p', 'episodes-error');
-    msg.appendChild(document.createTextNode('Les épisodes ne peuvent pas être affichés pour le moment. Retrouvez-les directement sur '));
-    var a = el('a', null, 'notre chaîne YouTube');
+    msg.appendChild(document.createTextNode('Les épisodes ne peuvent pas être affichés pour le moment. Retrouve-les directement sur '));
+    var a = el('a', null, 'ma chaîne YouTube');
     a.href = CHANNEL_URL;
     a.target = '_blank';
     a.rel = 'noopener noreferrer';

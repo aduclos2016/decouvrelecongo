@@ -32,9 +32,9 @@ document.addEventListener('touchstart', () => {}, { passive: true });
 {
   const lieux = [
     { lat: -4.8156, lng: 11.8506, name: "La Côte Sauvage", desc: "La grande plage de Pointe-Noire, face à l'Atlantique. Le lieu de l'épisode 1.", color: '#1F4D3A', cat: 'green' },
-    { lat: -4.7404, lng: 11.8742, name: "Tchiali", desc: "Le quartier où Amandine a rencontré les Sapeurs.", color: '#1F4D3A', cat: 'green' },
-    { lat: -4.767, lng: 11.8732, name: "Loandjili", desc: "Le quartier des Toumbas, les grillades de rue du soir.", color: '#1F4D3A', cat: 'green' },
-    { lat: -4.7939, lng: 11.8727, name: "Le marché Oui", desc: "Un marché du quartier OCH, filmé pour la série.", color: '#1F4D3A', cat: 'green' },
+    { lat: -4.7404, lng: 11.8742, name: "Tchiali", desc: "Le quartier où j'ai rencontré les sapeurs.", color: '#1F4D3A', cat: 'green' },
+    { lat: -4.767, lng: 11.8732, name: "Loandjili", desc: "Le quartier des toumbas, les grillades de rue du soir.", color: '#1F4D3A', cat: 'green' },
+    { lat: -4.7939, lng: 11.8727, name: "Le marché du Oui", desc: "Un marché du quartier OCH, filmé pour la série.", color: '#1F4D3A', cat: 'green' },
     { lat: -4.7873, lng: 11.864, name: "Le Cercle Africain", desc: "Musée consacré à l'histoire et à la culture de la région.", color: '#E8A93C', cat: 'gold' },
     { lat: -4.8013, lng: 11.8402, name: "La gare de Pointe-Noire", desc: "La gare du chemin de fer Congo-Océan (CFCO).", color: '#C1602D', cat: 'terracotta' },
   ];
